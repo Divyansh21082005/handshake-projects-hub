@@ -2,7 +2,7 @@
 
 A focused prototype that helps students discover AI projects and understand their eligibility before applying.
 
-**Live Demo:** TBD — will add live URL after deployment  
+**Live Demo:** https://handshake-projects-hub.vercel.app/  
 **Data:** All personas, project records, applications, and figures are 100% made-up.
 
 ## What This Prototype Does & How to Run It
