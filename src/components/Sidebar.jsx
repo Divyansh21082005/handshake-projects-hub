@@ -1,0 +1,2 @@
+import { Sparkles, Layers, ChevronDown } from 'lucide-react'
+export default function Sidebar({toast}){return <aside className="sidebar"><div className="brand"><b>H</b></div><nav><button onClick={()=>toast()}><Sparkles size={17}/>AI Skills Studio<i/></button><button onClick={()=>toast()}><Layers size={17}/>Showcase</button><div className="side-rule"/><div className="side-label"><ChevronDown size={14}/>AI work</div><button className="selected">Projects</button><button onClick={()=>toast()}>Payments</button><button onClick={()=>toast()}>Referrals</button></nav></aside>}
